@@ -1,0 +1,17 @@
+{
+    "name": "acer/workshop8",
+    "autoload": {
+        "psr-4": {
+            "Acer\\Workshop8\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ashiyaaa121",
+            "email": "khatriashiya16@gmail.com"
+        }
+    ],
+    "require": {
+        "jenssegers/blade": "^1.4"
+    }
+}
